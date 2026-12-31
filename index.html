@@ -1,0 +1,177 @@
+<!doctype html><html lang="id"><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Salin kode Tematik Harian</title>
+<style>body{margin:32px auto;padding:0 18px;max-width:850px;background:#eef3ff;color:#162348;font:16px/1.5 system-ui}h1{font-size:25px}button{background:#184bcf;color:white;border:none;border-radius:12px;padding:15px 20px;font:bold 16px system-ui;cursor:pointer}textarea{background:#102044;color:#e0eaff;display:block;box-sizing:border-box;width:100%;padding:16px;height:44vh;border:none;border-radius:16px;margin:16px 0}small{display:block;margin:12px 0}</style>
+<h1>Tematik Harian · GitHub Pages</h1>
+<p>Salin kode ke file <b>index.html</b> di folder utama repositori GitHub. Pilih <b>Commit changes</b>.</p>
+<button onclick="copyAll()">Salin seluruh kode</button><small role=status id=result>100 produk · Rotasi acak · Jadwal WIB</small>
+<textarea readonly id=src spellcheck=false>&lt;!doctype html&gt;&lt;html lang=id&gt;
+&lt;meta charset=utf-8&gt;&lt;meta name=viewport content="width=device-width,initial-scale=1"&gt;&lt;title&gt;Tematik Harian&lt;/title&gt;
+&lt;body&gt;
+&lt;style&gt;
+*{box-sizing:border-box}body{margin:0;background:#f2f5fb;color:#162348;font:16px Arial,sans-serif}main,header{width:min(92%,820px);margin:auto}header,.row,button,footer{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:26px 0 34px;font-size:21px;letter-spacing:-.8px}button,input{font:inherit;color:inherit;border:1px solid #d8dfec;background:white;border-radius:13px;padding:13px;cursor:pointer}button{font-weight:bold;font-size:14px;justify-content:center}button:hover{filter:brightness(.95)}svg{flex:none}section{background:linear-gradient(120deg,#132d8c,#2256df 74%,#326bff);border-radius:26px;color:white;padding:clamp(22px,5vw,44px);position:relative;overflow:hidden;box-shadow:0 16px 32px #14399424}small{font-weight:bold;letter-spacing:1.7px;font-size:12px}.live{color:#adffcc}.art{position:absolute;width:32%;right:2%;top:16%;transform:rotate(9deg)}h1{position:relative;font-size:clamp(28px,5vw,44px);letter-spacing:-1.3px;width:70%;margin:28px 0 20px;line-height:1.09}.plu{display:inline-flex;align-items:center;background:#ffdf68;color:#112453;font-size:22px;padding:11px 16px;gap:12px;border-radius:12px;letter-spacing:1px}footer{border-top:1px solid #ffffff44;margin-top:34px;padding-top:20px;font-size:14px}article{margin:22px 0;background:white;border-radius:19px;padding:23px;border:1px solid #dee4ef}#count{font-size:26px;font-variant-numeric:tabular-nums;letter-spacing:1px}p{color:#566581;font-size:14px;line-height:1.5;margin:6px 0 0}.actions button{flex:1;padding:16px 5px}.primary{background:#194cd4;color:white;border:none}dialog{width:min(92%,390px);border:0;border-radius:20px;color:inherit;padding:25px}dialog::backdrop{background:#07153890}input{display:block;width:100%;margin:8px 0 16px}h2{margin:0 0 18px}#msg{text-align:center}#error{color:#bb3021}
+@media(max-width:550px){header{font-size:18px;padding:20px 0}header button{font-size:12px;padding:10px}.art{top:24%;width:30%;right:1%}h1{font-size:25px;width:73%}footer{font-size:12px}article{padding:17px;font-size:14px}#count{font-size:21px}small{font-size:10px}p{font-size:12px}}
+&lt;/style&gt;
+&lt;header&gt;&lt;b class=row&gt;&lt;svg width="33" height="35" viewBox="0 0 34 36"&gt;&lt;rect y="3" width="34" height="32" rx="9" fill="#194cd4"/&gt;&lt;path d="M10 2v7M24 2v7M10 21l5 5 10-11" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round"/&gt;&lt;/svg&gt;Tematik Harian&lt;/b&gt;&lt;button onclick="panel.showModal()"&gt;&lt;svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="white" stroke-width="1.6"&gt;&lt;path d="M0 5h16M0 11h16"/&gt;&lt;circle cx="5" cy="5" r="2"/&gt;&lt;circle cx="11" cy="11" r="2"/&gt;&lt;/svg&gt;Atur jam&lt;/button&gt;&lt;/header&gt;
+&lt;main&gt;&lt;section&gt;&lt;div class=row&gt;&lt;small class=live id=statusText&gt;MENYINKRONKAN&lt;/small&gt;&lt;small id=seq&gt;&lt;/small&gt;&lt;/div&gt;
+&lt;svg class=art viewBox="0 0 220 210" aria-hidden=true&gt;
+&lt;defs&gt;&lt;linearGradient id=y x2="0.4" y2="1"&gt;&lt;stop stop-color="#fff39b"/&gt;&lt;stop offset="1" stop-color="#ffae20"/&gt;&lt;/linearGradient&gt;&lt;/defs&gt;
+&lt;circle cx="110" cy="110" r="97" fill="#fff" opacity=".09"/&gt;&lt;ellipse cx="114" cy="184" rx="72" ry="11" fill="#092d99" opacity=".4"/&gt;
+&lt;g transform="rotate(-19 70 90)"&gt;&lt;rect x="54" y="23" width="24" height="31" rx="7" fill="#c2f8ff"/&gt;&lt;rect x="51" y="20" width="30" height="14" rx="4" fill="#54dacf"/&gt;&lt;rect x="40" y="45" width="52" height="95" rx="19" fill="#d3fcff"/&gt;&lt;path fill="#33c9c1" d="M40 70h52v32H40z"/&gt;&lt;/g&gt;
+&lt;g transform="rotate(12 140 85)"&gt;&lt;rect x="103" y="36" width="64" height="96" rx="6" fill="#ff8566"/&gt;&lt;path d="M103 49h64" stroke="#ffdfba" stroke-width="5"/&gt;&lt;circle cx="135" cy="76" r="16" fill="#ffe897"/&gt;&lt;/g&gt;
+&lt;path d="M27 96H193L174 166Q171 179 158 179H62Q49 179 46 166Z" fill="url(#y)"/&gt;&lt;path d="M25 100H195" stroke="#fff097" stroke-width="17" stroke-linecap="round"/&gt;&lt;path d="M73 127l4 28m33-28v28m37-28-4 28" stroke="#c57913" stroke-width="10" stroke-linecap="round"/&gt;&lt;path d="M109 99l59-72" stroke="#152d77" stroke-width="14" stroke-linecap="round"/&gt;&lt;circle cx="109" cy="99" r="5" fill="white"/&gt;&lt;path fill="#fff" d="M28 20l4 12 12 4-12 4-4 12-4-12-12-4 12-4zm158 35 3 9 9 3-9 3-3 9-3-9-9-3 9-3z"/&gt;&lt;/svg&gt;
+&lt;h1 id=product&gt;Memuat produk…&lt;/h1&gt;&lt;b class=plu&gt;&lt;small&gt;PLU&lt;/small&gt;&lt;span id=code&gt;—&lt;/span&gt;&lt;/b&gt;
+&lt;footer&gt;&lt;span id=period&gt;&lt;/span&gt;&lt;b id=hour&gt;&lt;/b&gt;&lt;/footer&gt;&lt;/section&gt;
+&lt;article class=row&gt;&lt;div&gt;&lt;b&gt;Pergantian berikutnya&lt;/b&gt;&lt;p id=nextLabel&gt;&lt;/p&gt;&lt;/div&gt;&lt;b id=count&gt;--:--:--&lt;/b&gt;&lt;/article&gt;
+&lt;div class="row actions"&gt;&lt;button onclick="copyText(code.textContent)"&gt;Salin PLU&lt;/button&gt;&lt;button class=primary onclick="share()"&gt;Bagikan tematik ↗&lt;/button&gt;&lt;/div&gt;&lt;p id=msg role=status&gt;&lt;/p&gt;&lt;/main&gt;
+&lt;dialog id=panel&gt;&lt;form id=settings&gt;&lt;h2&gt;Atur jam pergantian&lt;/h2&gt;&lt;label&gt;Setiap hari (WIB)&lt;input id=clock type=time required&gt;&lt;/label&gt;&lt;label&gt;Kunci admin&lt;input id=secret type=password required autocomplete=current-password&gt;&lt;/label&gt;&lt;p&gt;Perubahan berlaku langsung untuk semua toko. Sebelum jam ini, produk hari sebelumnya tetap tampil.&lt;/p&gt;&lt;p id=error&gt;&lt;/p&gt;&lt;br&gt;&lt;div class=row&gt;&lt;button type=button onclick="panel.close()"&gt;Batal&lt;/button&gt;&lt;button class=primary&gt;Simpan jam&lt;/button&gt;&lt;/div&gt;&lt;/form&gt;&lt;/dialog&gt;
+&lt;script&gt;
+const items=[
+"990055 LE MINERALE AIR MNRL PET 600ML",
+"5868 AQUA AIR MNRL PET 600ML",
+"424791 TELUR AYAM NGR /PCS (DC) ALF",
+"438877 ALFAMART AIR MNRL PET 600ML",
+"401181 FF SKM PUTIH PCH 535G",
+"196009 BEAR BRAND STERIL CAN 189ML",
+"120333 PUCUK HARUM TEH PET 350ML",
+"8658 INDOMIE GRG (GSS) 85G",
+"417805 KANZLER SGL KEJU 65G",
+"118335 SARI ROTI SW COKLAT 49G",
+"466601 AQUVIVA AIR MNRL 700ML",
+"126356 KIDDIES RIDE COIN CANDY",
+"404759 LE MINERALE AIR MNRL PET 1500ML",
+"115957 FF UHT PF COKELAT TP 225ML",
+"422731 MILKU COKELAT BTL 200ML",
+"462026 KANZLER SGL KEJU GOCHUJANG 60G",
+"423992 KANZLER SGL HOT 65G",
+"435578 KANZLER SGL GOCHUJANG 60G",
+"452607 MILKU MARIE BISC BTL 200ML",
+"115958 FF UHT PF STROBERI TP 225ML",
+"5867 AQUA AIR MNRL PET 1500ML",
+"438350 NIPIS MADU LIME SODA PET 330ML",
+"417804 KANZLER SGL ORI 65G",
+"414936 CRYSTALIN AIR MNRL PET 600ML",
+"8594 INDOMIE AYAM SPECIAL 68G",
+"403990 SOSRO TEH BOTOL ORI PET 350ML",
+"101642 NPL AIR MNRL PET 600ML",
+"154870 SAMPOERNA A MILD MRH PB 16",
+"262564 AQUA AIR MNRL BKL NAS GLN 19L",
+"432228 ALFA AIR MNRL DISNEY PET 330ML",
+"461989 WALL'S POPULAIRE CHOCO 90ML",
+"115959 FF UHT PF F.CREAM TP 225ML",
+"460878 ALFA AIR MNRL ONEPIECE FT 600ML",
+"121637 FLORIDINA ORANGE PET 350ML",
+"444755 WOW SPAGETI CARBONARA 80G",
+"120076 FF UHTOMEGA COKELAT 6X110ML",
+"441258 COLLAGENA STERIL CAN 189ML",
+"422917 RTD KOPI DJADOEL BSPOT 16OZ",
+"425115 MATERAI 10000",
+"422952 MILKU STROBERI BTL 200ML",
+"432393 GOLDA CAPPUCCINO PET 200ML",
+"438879 ALFAMART AIR MNRL PET 1500ML",
+"136938 CHUPACHUPS CALCIVITA CRM 10.5G",
+"401180 FF SKM COKELAT PCH 535G",
+"1595 SILVER QUEEN ALMOND 52G",
+"426512 VIT AIR MNRL PET 550ML",
+"448501 CLEO AIR MNRL PET 1L",
+"125134 PUCUK HARUM TEH LS PET 350ML",
+"8596 INDOMIE AYAM BAWANG 69G",
+"460529 DJARUM 76 APEL ROYAL 12",
+"244111 SUNCO MYK GRG PCH 2L",
+"461990 WALL'S POPULAIRE STR 90ML",
+"425822 FLORIDINA ORANGE COCO PET 350ML",
+"660039 MY ROTI TAWAR FUNWARI 8S",
+"461599 WOW SPAGETI GORENG 79G",
+"422782 LE MINERALE AIR MNRL GLN 15L",
+"224208 SEDAAP MIE GRG 91G",
+"440527 MAMA LEMON JRK NIPIS 920G",
+"439421 RTD ES KOPI SUSU 16OZ",
+"442252 MILKU ORIGINAL BTL 200 ML",
+"6171 ULTRA MILK UHT COKELAT TP 250ML",
+"1352 SILVER QUEEN CASHEW 52G",
+"421454 ALFAMART FAC TISSUE PACK 220S",
+"444756 WOW SPAGETI BOLOGNESE 76G",
+"620309 WALL'S P.POP RAINBOW POWER 55ML",
+"103092 POCARI SWEAT PET 500ML",
+"417806 KANZLER SGL MINI 65G",
+"459540 BEAR BRAND STERIL CLGN CAN189ML",
+"103227 FORVITA MARGARIN SAC 200G",
+"429494 ALFAMART JAS HJN JKT CLN",
+"195674 SANIA MYK GRG PCH 2L",
+"406643 GMP GULA KRISTAL PUTIH  1KG",
+"8603 INDOMIE SOTO MIE 70G",
+"6170 ULTRA MILK UHT F.CREAM TP 1L",
+"120193 INDOMIE GRG RENDANG 91G",
+"412212 BINTANG ZERO CAN 330ML",
+"465771 KANZLER BAKSO GOCHUJANG 55G",
+"156449 GG SURYA COKLAT 16 (PB)",
+"444586 WONHAE FLOATY SNACK ORI 60G",
+"109497 POCARI SWEAT PET 350ML",
+"103194 YOU C1000 ORANGE BTL 140ML",
+"990150 PRISTINE 8.6+ WTR PET 400ML",
+"990149 HYDRO COCO ORIGINAL PET 500ML",
+"174590 ULTRA MILK UHT COKELAT TP 200ML",
+"6173 ULTRA MILK UHT F.CREAM TP 250ML",
+"76272 SINDE LRTN JAMBU CAN 320ML",
+"415665 SEDAAP MIE GRG 5X91G",
+"461612 GOLDA AREN LATTE PET 200ML",
+"445367 SAMPOERNA A MILD SPC ED 89",
+"234 DJI SAM SOE 12",
+"125282 ALFAMART LIGHTER MECANIC",
+"126475 PEPSODENT PG ECONOMY JUMBO 225G",
+"421456 ALFAMART FAC TISSUE 400S",
+"419132 RTD ICED PALM SGR LTE BSPOT16OZ",
+"407838 SASA SANTAN TCA 65ML",
+"445726 NESCAFE ICE ROAST BAG 10X2G",
+"427004 NESCAFE LATTE CAN 220ML",
+"110156 SIDOMUNCUL T.ANGIN SAC 15ML",
+"414350 KUN UHT CHOMALT TPK 170ML",
+"433323 SUNLIGHT J.NPS/P.LIME 610/650G"], active=function active(now,time){
+ const [h,m]=time.split(':').map(Number), day=86400000,start=Date.UTC(2026,11,31,h-7,m)
+ const n=Math.floor((now-start)/day)
+ const cycle=Math.floor(n/100),i=n-cycle*100
+ // One shared shuffle per cycle. Keep the already published first day.
+ function shuffle(c){
+   let seed=(c^0x7eb285da)&gt;&gt;&gt;0
+   const a=Array.from({length:100},(_,j)=&gt;j)
+   const start=c===0?1:0
+   for(let j=99;j&gt;start;j--){
+     seed=(Math.imul(seed,1664525)+1013904223)&gt;&gt;&gt;0
+     const k=start+Math.floor(seed/4294967296*(j-start+1))
+     ;[a[j],a[k]]=[a[k],a[j]]
+   }
+   if(c===-1 &amp;&amp; a[99]===0)[a[98],a[99]]=[a[99],a[98]]
+   return a
+ }
+ const order=shuffle(cycle)
+ if(order[0]===shuffle(cycle-1)[99])[order[0],order[1]]=[order[1],order[0]]
+ return {i,index:order[i],next:start+(n+1)*day}
+}
+let time,base,stamp,online=false
+function date(t){return new Date(t).toLocaleDateString('id-ID',{timeZone:'Asia/Jakarta',weekday:'long',day:'numeric',month:'long',year:'numeric'})}
+function draw(){
+ if(!time)return
+ const now=base+performance.now()-stamp,{i,index,next}=active(now,time),line=items[index],cut=line.indexOf(' ')
+ product.textContent=line.slice(cut+1);code.textContent=line.slice(0,cut)
+ seq.textContent='HARI '+(i+1)+' / 100';period.textContent=date(next-86400000);hour.textContent=time+' WIB'
+ nextLabel.textContent=date(next).split(',')[0]+', '+time+' WIB'
+ count.textContent=new Date(Math.ceil((next-now)/1000)*1000).toISOString().slice(11,19).replace(/^00:00:00$/,'24:00:00')
+}
+async function sync(save=false){
+ try{
+ const r=await fetch('https://tematik-harian-toko.sincerebeach256.chatgpt.site/jam',save?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key:secret.value,time:clock.value})}:{})
+ if(r.status===403){error.textContent='Periksa kunci admin dan jam.';return}
+ if(!r.ok)throw Error()
+ const d=await r.json();base=d.now;stamp=performance.now();time=d.time;if(!online)msg.textContent='';online=true
+ statusText.textContent='● PRODUK AKTIF';draw()
+ if(save){panel.close();msg.textContent='Jam tersimpan untuk semua toko.'}
+ if(!panel.open)clock.value=time
+ }catch{statusText.textContent='GAGAL SINKRON';if(save)error.textContent='Gagal menyimpan. Coba lagi.';else msg.textContent='Mencoba menghubungkan ulang…';online=false}
+}
+settings.onsubmit=e=&gt;{e.preventDefault();sync(true)}
+panel.onclose=()=&gt;{secret.value='';error.textContent='';clock.value=time||'00:00'}
+async function copyText(t){if(!time)return;try{await navigator.clipboard.writeText(t);msg.textContent='Berhasil disalin.'}catch{prompt('Salin teks ini',t)}}
+async function share(){if(!time)return;const text=['Tematik Harian • '+period.textContent,product.textContent,'PLU '+code.textContent,location.origin+location.pathname].join(String.fromCharCode(10));try{if(navigator.share)await navigator.share({text});else await copyText(text)}catch(e){if(e.name!='AbortError')copyText(text)}}
+sync();setInterval(draw,500);setInterval(()=&gt;{if(!document.hidden)sync()},30000);document.onvisibilitychange=()=&gt;{if(!document.hidden)sync()}
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;</textarea>
+<p>Di <b>Settings → Pages</b>, pilih <b>Deploy from a branch → main → / (root) → Save</b>. Gunakan alamat GitHub Pages berakhiran github.io dengan jalur repositori.</p>
+<p>Menu Atur jam memakai server Tematik Harian yang sudah aktif. Gunakan kunci admin lama hanya di menu itu. File lokal dan domain khusus tidak terhubung ke jadwal.</p>
+<script>async function copyAll(){const t=document.getElementById('src');t.focus();t.select();t.setSelectionRange(0,t.value.length);let ok=false;try{await navigator.clipboard.writeText(t.value);ok=true}catch{try{ok=document.execCommand('copy')}catch{}}document.getElementById('result').textContent=ok?'Kode tersalin. Tempel di index.html.':'Kode sudah dipilih. Tekan Salin atau Ctrl+C.'}</script></html>
